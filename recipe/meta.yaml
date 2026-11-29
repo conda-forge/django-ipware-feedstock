@@ -1,5 +1,5 @@
 {% set name = "django-ipware" %}
-{% set version = "8.0.0" %}
+{% set version = "9.0.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 377cc7926ea377d8f544511b019cd32b28060e1c9caa3d0c43c3e5e923560f33
+  sha256: 3087d933d4158e64a7b0463b74ed39cd2dadb36efc3eac0bbdc72fb39c7acd43
 
 build:
   number: 0
